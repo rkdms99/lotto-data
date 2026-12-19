@@ -1,8 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-20",
   "draws": [
-    {"round": 1235, "drawDate": "2026-08-01", "numbers": [6, 7, 11, 15, 39, 43], "bonus": 20, "firstWinners": 9, "prizes": {"1": 3090961625}},
     {"round": 1236, "drawDate": "2026-08-08", "numbers": [12, 18, 21, 29, 34, 38], "bonus": 10, "firstWinners": 11, "prizes": {"1": 2441919375}},
     {"round": 1237, "drawDate": "2026-08-15", "numbers": [10, 20, 23, 34, 37, 40], "bonus": 36, "firstWinners": 23, "prizes": {"1": 1214932680}},
     {"round": 1238, "drawDate": "2026-08-22", "numbers": [2, 13, 18, 32, 38, 42], "bonus": 22, "firstWinners": 23, "prizes": {"1": 1197258718}},
@@ -21,6 +20,7 @@
     {"round": 1251, "drawDate": "2026-11-21", "numbers": [14, 18, 19, 29, 40, 45], "bonus": 1, "firstWinners": 14, "prizes": {"1": 2068843286, "2": 50284386, "3": 1693196}},
     {"round": 1252, "drawDate": "2026-11-28", "numbers": [9, 19, 23, 28, 33, 44], "bonus": 43, "firstWinners": 16, "prizes": {"1": 1759099758, "2": 55844437, "3": 1266451}},
     {"round": 1253, "drawDate": "2026-12-05", "numbers": [6, 12, 16, 20, 32, 41], "bonus": 18, "firstWinners": 16, "prizes": {"1": 1681434985, "2": 50380075, "3": 1180265}},
-    {"round": 1254, "drawDate": "2026-12-12", "numbers": [24, 33, 36, 39, 41, 43], "bonus": 23, "firstWinners": 20, "prizes": {"1": 1465062394, "2": 65993802, "3": 1596973}}
+    {"round": 1254, "drawDate": "2026-12-12", "numbers": [24, 33, 36, 39, 41, 43], "bonus": 23, "firstWinners": 20, "prizes": {"1": 1465062394, "2": 65993802, "3": 1596973}},
+    {"round": 1255, "drawDate": "2026-12-19", "numbers": [4, 14, 16, 23, 31, 45], "bonus": 27, "firstWinners": 14, "prizes": {"1": 2038660849, "2": 65162676, "3": 1456484}}
   ]
 }
